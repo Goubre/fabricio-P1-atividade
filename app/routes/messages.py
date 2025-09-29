@@ -5,8 +5,8 @@ from bson import ObjectId
 from datetime import datetime, timezone
 
 from app.database import get_db, serialize_doc
-from app.models import MessageIn, MessageOut
-from app.ws_manager import manager
+from app.models import MsgInput, MsgOutput
+from app.ws_manager import gerenciador
 
 router = APIRouter()
 db = get_db()
